@@ -1,0 +1,11 @@
+C:\Users\ok_user\Documents\github\toggApp\toggApp\obj\Release\net6.0\PubTmp\Out\toggApp.exe
+C:\Users\ok_user\Documents\github\toggApp\toggApp\obj\Release\net6.0\PubTmp\Out\appsettings.Development.json
+C:\Users\ok_user\Documents\github\toggApp\toggApp\obj\Release\net6.0\PubTmp\Out\appsettings.json
+C:\Users\ok_user\Documents\github\toggApp\toggApp\obj\Release\net6.0\PubTmp\Out\toggApp.dll
+C:\Users\ok_user\Documents\github\toggApp\toggApp\obj\Release\net6.0\PubTmp\Out\toggApp.deps.json
+C:\Users\ok_user\Documents\github\toggApp\toggApp\obj\Release\net6.0\PubTmp\Out\toggApp.runtimeconfig.json
+C:\Users\ok_user\Documents\github\toggApp\toggApp\obj\Release\net6.0\PubTmp\Out\toggApp.pdb
+C:\Users\ok_user\Documents\github\toggApp\toggApp\obj\Release\net6.0\PubTmp\Out\Microsoft.OpenApi.dll
+C:\Users\ok_user\Documents\github\toggApp\toggApp\obj\Release\net6.0\PubTmp\Out\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\ok_user\Documents\github\toggApp\toggApp\obj\Release\net6.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\ok_user\Documents\github\toggApp\toggApp\obj\Release\net6.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerUI.dll
